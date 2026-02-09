@@ -1,0 +1,287 @@
+@import url('https://fonts.googleapis.com/css2?family=Nerko+One&display=swap');
+
+div,header,body{
+    border: dotted 1px rgba(255, 0, 0, 0);
+} 
+
+.row{
+    display: flex;
+}
+.column{
+    display: flex;
+    flex-direction: column;
+}
+
+p,button,a{
+    font-family: "Montserrat", sans-serif;
+}
+
+span{
+    display: none;
+}
+
+header{
+    font-family: "Nerko One", cursive;
+    color: #ff9614;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+    font-size: 1.5rem;
+    text-align: center;
+    height: 4rem;
+    h1{
+        margin:0 1rem;
+    }
+}
+
+main{
+    background-color: #f6f5f3;
+    width: 100%;
+    padding: 0 1rem;
+    .intestation{
+        justify-content: space-between;
+        padding: 1rem 1rem;
+        .title{
+            .Title1,.Title2{
+                font-size: 2rem;
+                margin: 0;
+                font-weight: 1000;
+                color: #4e3969;
+            }
+        }
+        .rate{
+            padding: 0 0.5rem;
+            gap:0.5rem;
+            align-items: center;
+            .bi{
+                color: #ff9614;
+            }
+            button{
+                padding: 0.5rem 1rem;
+                border-radius: 1rem;
+                color: white;
+                background-color: #ff9614;
+                border:none;
+            }
+        }
+    } 
+    .info_section{
+        width: 100%;
+        .main_info{
+            margin: 1.5rem 1.5rem;
+            padding: 1rem 1rem;
+            background-color: #f6f5f9;
+            .kcal_info{
+                justify-content: space-between;
+                p{
+                    background-color: #7b69a2;
+                    color: white;
+                    padding: 0.5rem 0.5rem;
+                    border-radius: 0.5rem;
+                }
+                button{
+                    background-color: rgba(255, 255, 255, 0);
+                    border: none;
+                    color:#ff9614;
+                    font-size: 1.5rem;
+
+                }
+            } 
+            .line{
+                width: 100%;
+                height: 0.01px;
+                background-color: rgba(61, 60, 60, 0.116);
+            }   
+        }
+        .general_info{
+            .list_item{
+                line-height: 0.5rem;
+                align-items: baseline;
+                gap: 0.5rem;
+                min-height: 2rem;
+                margin: 0;
+                .fa, .bi{
+                    color:#ff9614;
+                    font-size: 0.9rem;
+                }
+                p{
+                    font-size: 0.9rem;
+                }
+            }       
+        }
+    }
+    .banner{
+        padding-top: 2rem;
+        img{
+            width: 100%;
+        }
+    }
+    .social{
+        margin-top: 2rem;
+        gap:0.5rem;
+        button{
+            width: 20%;
+            padding: 0.5rem 1rem;
+            background-color: white;
+            border:none;
+            border-radius: 5rem;
+            box-shadow: 2px 2px 2px rgba(0,0,0,0.1);
+            .fab{
+                font-size: 1.5rem;
+            }
+            span{
+                padding-left:1rem;
+                font-size: 1.5rem;
+                font-weight: 500;
+            }
+        }
+    }
+    .presentation_title{
+        font-size: 3rem;
+        padding: 0rem 2rem;
+        line-height: 0rem;
+        div{
+            width: 10rem;
+            height: 2px;
+            background-color: #ff9614;
+            margin: 0;
+        }
+    }
+    .description{
+        align-items: center;
+        .tiramisu_img{
+            padding-top: 1.6rem;
+            padding-right: 1rem;
+            width: 25rem;
+            
+        }
+        p{
+            font-size: 20px;
+            line-height: 2.5rem;
+        }
+        
+    }   
+}
+
+footer{
+    background-color: #7c69a4;
+    padding: 1rem 2rem;
+    div{
+        p,a,strong{
+        color: white;
+        }
+    }
+    .copyright{
+        justify-content: center;
+        text-align: center;
+    }
+    .link_class{
+        justify-content: center;
+        gap:0.5rem;
+        flex-wrap: wrap;
+    }  
+}
+
+.list_item{
+    padding: 0.5rem 0.5rem;
+    gap:0.5rem;
+    align-items: baseline;
+}
+
+@media screen and (min-width: 768px){
+    .description{
+        display: block;
+        padding: 0 2rem;
+    }
+    .tiramisu_img{
+        float: left;
+    }
+    .general_info{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+    .list_item{
+        width: 30%;
+        margin: 0;
+    
+    }
+    .note{
+        flex-grow: 1;
+    }
+    .Title2{
+        display: inline;
+    }
+    .Page_title{
+        text-align: left;
+    }  
+}
+
+.vide_and_info{
+    align-items: start;
+    background-color: white;
+    .video_container,iframe{
+        width: 100%;
+        aspect-ratio: 16/9; 
+    }
+}
+
+@media screen and (min-width: 992px){
+    .page_pie{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        .copyright{
+            width:auto;
+        }
+        .link_class{
+            width: auto;
+        }
+    }
+    .Container{
+        width: 992px;
+        margin: 0 auto;
+    }
+    span{
+        display: inline;
+    }
+    .vide_and_info{
+        flex-direction: row;
+    }
+    .video_container iframe {
+        width: 40rem;
+        height: 25rem;
+        display: block;
+    }
+
+    .info_section{
+        padding: 0; 
+    }
+    .general_info{
+
+        flex-wrap: nowrap;
+        flex-direction: column;
+        width: auto;
+    }
+    .list_item{
+        width: auto;
+        margin: 0;
+        height: 2rem;
+        padding: 0 1rem;
+    }
+    .general_info{
+        margin:0;
+        height: 3rem;
+    }
+    .main_info{
+        padding: 0;
+        margin: 0;
+    }
+    .kcal_info{
+        height: 4rem;
+        padding: 0, 2rem;
+    }
+}
+
+
+
+    
